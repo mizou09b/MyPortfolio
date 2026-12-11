@@ -7,6 +7,7 @@
 
     <title>Ramzi Ykrelef |Portfolio</title>
 
+    <link rel="stylesheet" href="style.css" />
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
@@ -15,7 +16,6 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
     />
-    <link rel="stylesheet" href="style.css" />
     <script src="script.js" defer></script>
   </head>
 
@@ -27,7 +27,7 @@
         <a href="#home" class="logo"> RY<span class="blue-dot">.</span> </a>
 
         <!-- Navigation links -->
-        <ul class="nav-links">
+        <ul class="nav-links" id="nav-menu">
           <li><a href="#home">Home</a></li>
           <li><a href="#about">About Me</a></li>
           <li><a href="#skills">Skills</a></li>
@@ -42,13 +42,15 @@
         </a>
 
         <!-- Mobile menu button -->
-        <button
-          class="menu-toggle"
-          aria-label="Toggle navigation menu"
-          aria-expanded="false"
-        >
-          ☰
-        </button>
+       <button
+    type="button"
+    class="menu-toggle"
+    aria-label="Toggle navigation menu"
+    aria-expanded="false"
+    aria-controls="nav-menu"
+>
+    ☰
+</button>
       </nav>
     </header>
 
