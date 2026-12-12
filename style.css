@@ -41,7 +41,7 @@ a {
 
 header {
     position: fixed;
-    top: 20px;
+    top: 15px;
     left: 0;
     width: 100%;
     padding: 0 5%;
@@ -51,7 +51,7 @@ header {
 .navbar {
     max-width: 1200px;
     margin: 0 auto;
-    padding: 15px 25px;
+    padding: 10px 20px;
 
     display: flex;
     align-items: center;
@@ -866,8 +866,9 @@ header {
 .project-content p {
     color: #9299a8;
     font-size: 13px;
-    line-height: 1.8;
-    margin-bottom: 20px;
+    line-height: 1.7;
+    margin-bottom: 16px;
+    min-height: 100px;
 }
 
 /* Technology tags */
@@ -1210,10 +1211,6 @@ header {
   }
 }
 
-/* ==========================
-   RESPONSIVE NAVBAR
-========================== */
-
 
 /* ==========================
    RESPONSIVE NAVBAR
@@ -1445,8 +1442,12 @@ header {
   }
 
   .project-content p {
-    min-height: auto;
-  }
+    color: #9299a8;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    min-height: 94px;
+}
 
   .project-filters {
     gap: 8px;
